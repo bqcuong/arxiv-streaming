@@ -2,8 +2,9 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-24**|**Not Just Any Example: Security Requirements and Fix Patterns for Guiding LLM Vulnerability Repair**|Zichen Liu et.al.|[2611.31993v1](http://arxiv.org/abs/2611.31993v1)|null|
 |**2026-10-29**|**ExploreRepair: Evidence-Specialized Agents for Vulnerability Repair under Information Constraints**|Duc Manh Tran et.al.|[2610.39899v1](http://arxiv.org/abs/2610.39899v1)|null|
-|**2026-10-23**|**DeepAVR: Deep Analysis via Multi-Agent Collaboration for Automated Vulnerability Repair**|Woorim Han et.al.|[2610.32345v1](http://arxiv.org/abs/2610.32345v1)|null|
+|**2026-11-24**|**DeepAVR: Deep Analysis via Multi-Agent Collaboration for Automated Vulnerability Repair**|Woorim Han et.al.|[2610.32345v2](http://arxiv.org/abs/2610.32345v2)|null|
 |**2026-10-14**|**P2Patch: Exploit-Guided Vulnerability Repair**|Mohsen Iranmanesh et.al.|[2610.20245v1](http://arxiv.org/abs/2610.20245v1)|null|
 |**2026-10-14**|**SecReason: Vulnerability Detection and In-Stream Self-Repair for LLM Code Generation**|Ruidong Han et.al.|[2610.14453v2](http://arxiv.org/abs/2610.14453v2)|null|
 |**2026-10-09**|**EviRepair: Evidence-Driven Agents for Reliable Vulnerability Repair**|Yilian Shi et.al.|[2610.13491v1](http://arxiv.org/abs/2610.13491v1)|null|
@@ -80,6 +81,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-24**|**Not Just Any Example: Security Requirements and Fix Patterns for Guiding LLM Vulnerability Repair**|Zichen Liu et.al.|[2611.31993v1](http://arxiv.org/abs/2611.31993v1)|null|
 |**2026-11-18**|**Mitigating fix reversal: Counterfactual constraints for function-level vulnerability detection**|Yun Bian et.al.|[2611.24489v1](http://arxiv.org/abs/2611.24489v1)|null|
 |**2026-11-17**|**Exploited Before It Was Fixed? Vulnerability Timelines from Open, Machine-Readable Evidence**|Cédric Bonhomme et.al.|[2611.22479v1](http://arxiv.org/abs/2611.22479v1)|null|
 |**2026-11-15**|**Found, but Not Fixed : From Software Vulnerability Discovery to Fixes with Iterative LLM Pipelines**|Youssef Gamal et.al.|[2611.19719v1](http://arxiv.org/abs/2611.19719v1)|null|
@@ -187,6 +189,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-24**|**Not Just Any Example: Security Requirements and Fix Patterns for Guiding LLM Vulnerability Repair**|Zichen Liu et.al.|[2611.31993v1](http://arxiv.org/abs/2611.31993v1)|null|
 |**2026-09-14**|**Adversarial Testing of Automated Program Repair Agents for Security Vulnerabilities**|Fares Trad et.al.|[2609.15963v1](http://arxiv.org/abs/2609.15963v1)|null|
 |**2026-09-01**|**From Silicon to Boot Code: Extending Automated Program Repair to Firmware-Layer Security Workarounds**|Maisha Mastora et.al.|[2609.01769v1](http://arxiv.org/abs/2609.01769v1)|null|
 |**2026-08-14**|**Does Fixing Break Security? An Empirical Study of Security Degradation in Iterative LLM-Driven Infrastructure-as-Code Repair**|Benjamin Agyekum et.al.|[2608.13404v2](http://arxiv.org/abs/2608.13404v2)|null|
@@ -223,6 +226,7 @@
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
 |**2006-12-11**|**Secure Classical Bit Commitment using Fixed Capacity Communication Channels**|Adrian Kent et.al.|[quant-ph/9906103v7](http://arxiv.org/abs/quant-ph/9906103v7)|null|
+|**2026-11-24**|**Not Just Any Example: Security Requirements and Fix Patterns for Guiding LLM Vulnerability Repair**|Zichen Liu et.al.|[2611.31993v1](http://arxiv.org/abs/2611.31993v1)|null|
 |**2026-11-17**|**Missing Security-Fix Backporting for GitHub Actions Workflows**|Chengyan Ma et.al.|[2611.22519v1](http://arxiv.org/abs/2611.22519v1)|null|
 |**2026-11-02**|**Fixed Detectors, Moving Code: How Well Do Static Security Analyzers Hold Up over a Decade of C/C++ Evolution?**|Junhua Tang et.al.|[2611.03742v1](http://arxiv.org/abs/2611.03742v1)|null|
 |**2026-08-14**|**Does Fixing Break Security? An Empirical Study of Security Degradation in Iterative LLM-Driven Infrastructure-as-Code Repair**|Benjamin Agyekum et.al.|[2608.13404v2](http://arxiv.org/abs/2608.13404v2)|null|
