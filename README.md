@@ -2,6 +2,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-26**|**SecRTL-Bench: Benchmarking LLMs on IP-Level RTL Vulnerability Detection, Localization, and Repair**|Qian Peng et.al.|[2611.35437v1](http://arxiv.org/abs/2611.35437v1)|null|
 |**2026-11-24**|**Not Just Any Example: Security Requirements and Fix Patterns for Guiding LLM Vulnerability Repair**|Zichen Liu et.al.|[2611.31993v1](http://arxiv.org/abs/2611.31993v1)|null|
 |**2026-10-29**|**ExploreRepair: Evidence-Specialized Agents for Vulnerability Repair under Information Constraints**|Duc Manh Tran et.al.|[2610.39899v1](http://arxiv.org/abs/2610.39899v1)|null|
 |**2026-11-24**|**DeepAVR: Deep Analysis via Multi-Agent Collaboration for Automated Vulnerability Repair**|Woorim Han et.al.|[2610.32345v2](http://arxiv.org/abs/2610.32345v2)|null|
@@ -266,6 +267,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-27**|**Human Reviewers' Attitudes Toward LLM-generated Security Patches: A Controlled Experiment**|Emanuele Iannone et.al.|[2611.37680v1](http://arxiv.org/abs/2611.37680v1)|null|
 |**2026-11-06**|**Agents on the Patch Path: Mining AI-Associated Security Remediation in GitHub Security Advisories**|Claudio Segal et.al.|[2611.09808v1](http://arxiv.org/abs/2611.09808v1)|null|
 |**2026-10-28**|**DeepDiff: Neuro-Dynamic Regression-Freedom Checking for Security Patch Validation**|Laboni Sarker et.al.|[2610.39066v1](http://arxiv.org/abs/2610.39066v1)|null|
 |**2026-09-07**|**One Is Not Enough: The Untold Story of Multiple Security Patches for One Vulnerability**|Fangyuan Zhang et.al.|[2609.07224v1](http://arxiv.org/abs/2609.07224v1)|null|
