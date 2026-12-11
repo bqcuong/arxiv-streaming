@@ -9,13 +9,13 @@
 |**2026-11-24**|**DeepAVR: Deep Analysis via Multi-Agent Collaboration for Automated Vulnerability Repair**|Woorim Han et.al.|[2610.32345v2](http://arxiv.org/abs/2610.32345v2)|null|
 |**2026-10-14**|**P2Patch: Exploit-Guided Vulnerability Repair**|Mohsen Iranmanesh et.al.|[2610.20245v1](http://arxiv.org/abs/2610.20245v1)|null|
 |**2026-10-14**|**SecReason: Vulnerability Detection and In-Stream Self-Repair for LLM Code Generation**|Ruidong Han et.al.|[2610.14453v2](http://arxiv.org/abs/2610.14453v2)|null|
-|**2026-10-09**|**EviRepair: Evidence-Driven Agents for Reliable Vulnerability Repair**|Yilian Shi et.al.|[2610.13491v1](http://arxiv.org/abs/2610.13491v1)|null|
+|**2026-12-09**|**EviRepair: Evidence-Driven Agents for Reliable Vulnerability Repair**|Yilian Shi et.al.|[2610.13491v2](http://arxiv.org/abs/2610.13491v2)|null|
 |**2026-10-05**|**Where Did the Repair First Go Wrong? Localizing the Origins of Silent Failures in Agentic Vulnerability Repair**|Wenji Bai et.al.|[2610.06163v1](http://arxiv.org/abs/2610.06163v1)|null|
 |**2026-09-22**|**Metrics Failure in LLM-Based Code Vulnerability Repair: An Empirical Study and a Change-Aware Screen**|Om Nepal et.al.|[2609.26749v1](http://arxiv.org/abs/2609.26749v1)|null|
 |**2026-09-14**|**Adversarial Testing of Automated Program Repair Agents for Security Vulnerabilities**|Fares Trad et.al.|[2609.15963v1](http://arxiv.org/abs/2609.15963v1)|null|
 |**2026-08-05**|**LLM-Assisted Detection and Repair of Hardware Security Vulnerabilities in Verilog Designs**|Ethen Santana et.al.|[2608.04907v1](http://arxiv.org/abs/2608.04907v1)|null|
 |**2026-08-01**|**Vul4Py: Benchmarking Automated Vulnerability Repair in Python with Paired Exploit and Functional Oracles**|Tan Bui et.al.|[2608.00692v1](http://arxiv.org/abs/2608.00692v1)|null|
-|**2026-07-31**|**AgenticRepair: Multi-Faceted Program Context Engineering for Agentic Vulnerability Repair**|Michael Fu et.al.|[2607.29422v1](http://arxiv.org/abs/2607.29422v1)|null|
+|**2026-12-08**|**AgenticRepair: Multi-Faceted Program Context Engineering for Agentic Vulnerability Repair**|Michael Fu et.al.|[2607.29422v2](http://arxiv.org/abs/2607.29422v2)|null|
 |**2026-07-01**|**Knowledge-Enhanced Agentic Vulnerability Repair**|Sicong Cao et.al.|[2607.00820v1](http://arxiv.org/abs/2607.00820v1)|null|
 |**2026-06-21**|**RAVEN: Agentic RAG for Automated Vulnerability Repair**|Varun Gadey et.al.|[2606.22647v1](http://arxiv.org/abs/2606.22647v1)|null|
 |**2026-10-21**|**Learning from Repair Experience: Self-Evolving Agents for Automated Vulnerability Repair**|Haichuan Hu et.al.|[2605.30105v3](http://arxiv.org/abs/2605.30105v3)|null|
@@ -83,6 +83,8 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-10**|**GitHubAD: A Full-History Test Collection for Tracing Vulnerabilities to Their Fixing Commits**|Guanqun Yang et.al.|[2612.16034v1](http://arxiv.org/abs/2612.16034v1)|null|
+|**2026-12-08**|**A Fix Is a Specification: Synthesizing Vulnerability Detection Rules with Provable Alert Bounds**|Ruitao Feng et.al.|[2612.12464v1](http://arxiv.org/abs/2612.12464v1)|null|
 |**2026-11-30**|**Two Views, One Fix: Multi-Modal Learning for Automated Vulnerability Repair**|Noah Frontzkowski et.al.|[2611.40698v1](http://arxiv.org/abs/2611.40698v1)|null|
 |**2026-11-24**|**Not Just Any Example: Security Requirements and Fix Patterns for Guiding LLM Vulnerability Repair**|Zichen Liu et.al.|[2611.31993v1](http://arxiv.org/abs/2611.31993v1)|null|
 |**2026-11-18**|**Mitigating fix reversal: Counterfactual constraints for function-level vulnerability detection**|Yun Bian et.al.|[2611.24489v1](http://arxiv.org/abs/2611.24489v1)|null|
@@ -140,7 +142,7 @@
 |**2026-11-04**|**PatchCon: Patch-aware Weighted Supervised Contrastive Learning for Vulnerability Detection**|Chaomeng Lu et.al.|[2611.06583v1](http://arxiv.org/abs/2611.06583v1)|null|
 |**2026-10-07**|**On the Reliability of LLM-Based Vulnerability Patching Benchmarks**|Dang K Le et.al.|[2610.10150v1](http://arxiv.org/abs/2610.10150v1)|null|
 |**2026-09-30**|**COMPASS: Predicting the Relationship of Multiple Patches for Vulnerabilities with LLMs**|Yi Song et.al.|[2609.39783v1](http://arxiv.org/abs/2609.39783v1)|null|
-|**2026-09-12**|**SkillSecurer: Detecting and Patching Prompt-Injection Vulnerabilities in AI Agent Skills**|Donato Mecca et.al.|[2609.14079v1](http://arxiv.org/abs/2609.14079v1)|null|
+|**2026-12-09**|**SkillSecurer: Detecting and Patching Prompt-Injection Vulnerabilities in AI Agent Skills**|Donato Mecca et.al.|[2609.14079v2](http://arxiv.org/abs/2609.14079v2)|null|
 |**2026-09-07**|**One Is Not Enough: The Untold Story of Multiple Security Patches for One Vulnerability**|Fangyuan Zhang et.al.|[2609.07224v1](http://arxiv.org/abs/2609.07224v1)|null|
 |**2026-09-03**|**PatchBench: Evaluating AI Agents for Vulnerability Patching**|Chihao Shen et.al.|[2609.04075v1](http://arxiv.org/abs/2609.04075v1)|null|
 |**2026-07-24**|**PoCEvolve: Generating Proof-of-Concept Exploits from Security Patches with Vulnerability-Aware Prompt Evolution**|Duc Manh Tran et.al.|[2607.22076v1](http://arxiv.org/abs/2607.22076v1)|null|
