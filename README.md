@@ -272,6 +272,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-11**|**Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers**|Adam Mastalerz et.al.|[2612.17823v1](http://arxiv.org/abs/2612.17823v1)|null|
 |**2026-11-27**|**Human Reviewers' Attitudes Toward LLM-generated Security Patches: A Controlled Experiment**|Emanuele Iannone et.al.|[2611.37680v1](http://arxiv.org/abs/2611.37680v1)|null|
 |**2026-11-06**|**Agents on the Patch Path: Mining AI-Associated Security Remediation in GitHub Security Advisories**|Claudio Segal et.al.|[2611.09808v1](http://arxiv.org/abs/2611.09808v1)|null|
 |**2026-10-28**|**DeepDiff: Neuro-Dynamic Regression-Freedom Checking for Security Patch Validation**|Laboni Sarker et.al.|[2610.39066v1](http://arxiv.org/abs/2610.39066v1)|null|
