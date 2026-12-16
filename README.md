@@ -83,6 +83,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-14**|**VulRef: Historical Fixes as References Help LLMs Tell Vulnerable Code from Its Patch**|Wenjing Cai et.al.|[2612.23103v1](http://arxiv.org/abs/2612.23103v1)|null|
 |**2026-12-10**|**GitHubAD: A Full-History Test Collection for Tracing Vulnerabilities to Their Fixing Commits**|Guanqun Yang et.al.|[2612.16034v1](http://arxiv.org/abs/2612.16034v1)|null|
 |**2026-12-08**|**A Fix Is a Specification: Synthesizing Vulnerability Detection Rules with Provable Alert Bounds**|Ruitao Feng et.al.|[2612.12464v1](http://arxiv.org/abs/2612.12464v1)|null|
 |**2026-11-30**|**Two Views, One Fix: Multi-Modal Learning for Automated Vulnerability Repair**|Noah Frontzkowski et.al.|[2611.40698v1](http://arxiv.org/abs/2611.40698v1)|null|
@@ -139,6 +140,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-14**|**VulRef: Historical Fixes as References Help LLMs Tell Vulnerable Code from Its Patch**|Wenjing Cai et.al.|[2612.23103v1](http://arxiv.org/abs/2612.23103v1)|null|
 |**2026-11-04**|**PatchCon: Patch-aware Weighted Supervised Contrastive Learning for Vulnerability Detection**|Chaomeng Lu et.al.|[2611.06583v1](http://arxiv.org/abs/2611.06583v1)|null|
 |**2026-10-07**|**On the Reliability of LLM-Based Vulnerability Patching Benchmarks**|Dang K Le et.al.|[2610.10150v1](http://arxiv.org/abs/2610.10150v1)|null|
 |**2026-09-30**|**COMPASS: Predicting the Relationship of Multiple Patches for Vulnerabilities with LLMs**|Yi Song et.al.|[2609.39783v1](http://arxiv.org/abs/2609.39783v1)|null|
