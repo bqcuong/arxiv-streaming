@@ -233,6 +233,7 @@
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
 |**2006-12-11**|**Secure Classical Bit Commitment using Fixed Capacity Communication Channels**|Adrian Kent et.al.|[quant-ph/9906103v7](http://arxiv.org/abs/quant-ph/9906103v7)|null|
+|**2026-12-16**|**Claimed Fixed, Merged, but Verified? The Verification Gap in Security Review of Agent-Authored Pull Requests**|Niruthiha Selvanayagam et.al.|[2612.25697v1](http://arxiv.org/abs/2612.25697v1)|null|
 |**2026-11-30**|**Security Fix Dynamics: the Case of the Linux Kernel**|Nicholas CL Beale et.al.|[2611.41856v1](http://arxiv.org/abs/2611.41856v1)|null|
 |**2026-11-24**|**Not Just Any Example: Security Requirements and Fix Patterns for Guiding LLM Vulnerability Repair**|Zichen Liu et.al.|[2611.31993v1](http://arxiv.org/abs/2611.31993v1)|null|
 |**2026-11-17**|**Missing Security-Fix Backporting for GitHub Actions Workflows**|Chengyan Ma et.al.|[2611.22519v1](http://arxiv.org/abs/2611.22519v1)|null|
