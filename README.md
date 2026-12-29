@@ -140,6 +140,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-26**|**Evaluating the Robustness of MCP Vulnerability Patches Against Tool-Poisoning Attacks**|Aditya Akella et.al.|[2612.43034v1](http://arxiv.org/abs/2612.43034v1)|null|
 |**2026-12-14**|**VulRef: Historical Fixes as References Help LLMs Tell Vulnerable Code from Its Patch**|Wenjing Cai et.al.|[2612.23103v1](http://arxiv.org/abs/2612.23103v1)|null|
 |**2026-11-04**|**PatchCon: Patch-aware Weighted Supervised Contrastive Learning for Vulnerability Detection**|Chaomeng Lu et.al.|[2611.06583v1](http://arxiv.org/abs/2611.06583v1)|null|
 |**2026-10-07**|**On the Reliability of LLM-Based Vulnerability Patching Benchmarks**|Dang K Le et.al.|[2610.10150v1](http://arxiv.org/abs/2610.10150v1)|null|
