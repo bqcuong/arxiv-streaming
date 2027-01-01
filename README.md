@@ -2,6 +2,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-31**|**EviFix: Strategy-Constrained Evidence Reasoning for Automated Vulnerability Repair**|Fujie Zhou et.al.|[2612.50929v1](http://arxiv.org/abs/2612.50929v1)|null|
 |**2026-11-30**|**Two Views, One Fix: Multi-Modal Learning for Automated Vulnerability Repair**|Noah Frontzkowski et.al.|[2611.40698v1](http://arxiv.org/abs/2611.40698v1)|null|
 |**2026-11-26**|**SecRTL-Bench: Benchmarking LLMs on IP-Level RTL Vulnerability Detection, Localization, and Repair**|Qian Peng et.al.|[2611.35437v1](http://arxiv.org/abs/2611.35437v1)|null|
 |**2026-11-24**|**Not Just Any Example: Security Requirements and Fix Patterns for Guiding LLM Vulnerability Repair**|Zichen Liu et.al.|[2611.31993v1](http://arxiv.org/abs/2611.31993v1)|null|
